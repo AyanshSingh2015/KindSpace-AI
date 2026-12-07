@@ -54,7 +54,7 @@ def call_gemini(prompt):
             if text:
                 return text.strip(), True
         except Exception as exc:
-            st.error(f"Gemini API error: {type(exc).__name__}: {exc}")
+            return f"Live AI is temporarily unavailable ({type(exc).__name__}). Please use the demo response or try again later.", False
     return "", False
 
 def classify_message(message):
